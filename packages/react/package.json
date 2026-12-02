@@ -36,8 +36,8 @@
     "build"
   ],
   "scripts": {
-    "dev": "node --watch-path=src --watch-preserve-output node_modules/unbuild/dist/cli.mjs",
-    "build": "pnpm typecheck && unbuild",
+    "dev": "node init && node --watch-path=src --watch-preserve-output node_modules/unbuild/dist/cli.mjs",
+    "build": "node init && pnpm typecheck && unbuild",
     "typecheck": "tsc --noEmit",
     "clean": "rm -rf build",
     "test": "vitest --run",
