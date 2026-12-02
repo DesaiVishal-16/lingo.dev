@@ -1,6 +1,6 @@
 {
   "name": "lingo.dev",
-  "version": "0.138.13",
+  "version": "0.138.14",
   "description": "Lingo.dev CLI",
   "private": false,
   "repository": {
@@ -64,8 +64,8 @@
   ],
   "scripts": {
     "lingo.dev": "node --inspect=9229 ./bin/cli.mjs",
-    "dev": "tsup --watch",
-    "build": "pnpm typecheck && tsup",
+    "dev": "node init && tsup --watch",
+    "build": "node init && pnpm typecheck && tsup",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
